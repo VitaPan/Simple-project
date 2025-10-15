@@ -1,0 +1,15 @@
+@mixin container {
+    max-width: 1110px;
+    margin: 0 auto;
+}
+
+.header {
+    &__container {
+        @include container;
+
+        &__logo {
+            width: 140px;
+            height: 22px;
+        }
+    }
+}
