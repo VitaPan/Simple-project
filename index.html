@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./scss/main.css">
 </head>
 
@@ -12,37 +15,38 @@
     <header class="header">
         <div class="header__container">
             <a class="header__logo" href="#">
-                <img alt="Simple company logo" src="./assets/icons/logo.svg">
+                <img class="header__logo-image" alt="Simple company logo" src="./assets/icons/logo.svg">
             </a>
             <nav class="header__nav">
                 <ul class="header__menu">
-                    <li><a href="#products" class="header__link">Продукция</a></li>
-                    <li><a href="#materials" class="header__link">Материалы</a></li>
-                    <li><a href="#about" class="header__link">О нас</a></li>
-                    <li><a href="#contacts" class="header__link">Контакты</a></li>
+                    <li class="header__item"><a href="#products" class="header__link">Продукция</a></li>
+                    <li class="header__item"><a href="#materials" class="header__link">Материалы</a></li>
+                    <li class="header__item"><a href="#about" class="header__link">О нас</a></li>
+                    <li class="header__item"><a href="#contacts" class="header__link">Контакты</a></li>
                 </ul>
+                <div class="header__actions">
+                    <button class="search-button">
+                        <img class="seach-button__image" src="./assets/icons/Search.png" alt="Search icon">
+                    </button>
+                    <button class="profile-button">
+                        <img class="profile-button__image" src="./assets/icons/log_in.png" alt="Log in icon">
+                    </button>
+                </div>
             </nav>
-            <div class="header__actions">
-                <button class="search-button">
-                    <img src="./assets/icons/Search.png" alt="Search icon">
-                </button>
-                <button class="profile-button">
-                    <img src="./assets/icons/log_in.png" alt="Log in icon">
-                </button>
-            </div>
         </div>
     </header>
 
     <main>
         <section class="hero">
+            <div class="hero__line"></div>
             <div class="hero__container">
                 <div class="hero__content">
-                    <h1 class="hero__title">Простые вещи. Из бумаги</h1>
-                    <p class="hero__description">Бума́га (предположительно от итал. bombagia, первоисточником же
-                        считается иранский) — волокнистый материал с минеральными добавками.</p>
+                    <h1 class="hero__title">Простые вещи. Из&nbsp;бумаги</h1>
+                    <p class="hero__description">Бума́га (предположительно от итал. bombagia, первоисточником&nbsp;же
+                        считается иранский) — волокнистый&nbsp;материал с минеральными добавками.</p>
                     <button class="hero__button">Каталог</button>
                 </div>
-                <img src="./assets/images/hero_pic.png" alt="Picture of paper">
+                <img class="hero__image" src="./assets/images/hero_pic.png" alt="Picture of paper">
             </div>
         </section>
 
@@ -52,26 +56,32 @@
                     <div class="materials-card">
                         <img class="materials-card__picture" src="./assets/images/Buissnes Cards v1.png"
                             alt="Card of materials">
-                        <h3 class="materials-card__title">V.1</h3>
-                        <p class="materials-card__description">Результат вашего обучения</p>
+                        <div class="materials-card__text">
+                            <h3 class="materials-card__title">V.1</h3>
+                            <p class="materials-card__description">Результат вашего обучения</p>
+                        </div>
                     </div>
                     <div class="materials-card">
                         <img class="materials-card__picture" src="./assets/images/Buissnes Cards v2.png"
                             alt="Card of materials">
-                        <h3 class="materials-card__title">V.2</h3>
-                        <p class="materials-card__description">Результат вашего обучения</p>
+                        <div class="materials-card__text">
+                            <h3 class="materials-card__title">V.2</h3>
+                            <p class="materials-card__description">Результат вашего обучения</p>
+                        </div>
                     </div>
                     <div class="materials-card">
                         <img class="materials-card__picture" src="./assets/images/Buissnes Cards v3.png"
                             alt="Card of materials">
-                        <h3 class="materials-card__title">V.3</h3>
-                        <p class="materials-card__description">Результат вашего обучения</p>
+                        <div class="materials-card__text">
+                            <h3 class="materials-card__title">V.3</h3>
+                            <p class="materials-card__description">Результат вашего обучения</p>
+                        </div>
                     </div>
                 </div>
                 <div class="materials__about">
                     <img class="materials__image" src="./assets/images/about_section.png" alt="Image of paper">
-                    <h2 class="materials__title">Максимальная белизна</h2>
                     <div class="materials__text">
+                        <h2 class="materials__title">Максимальная белизна</h2>
                         <p class="materials__description">Для повышения белизны, гладкости и мягкости в состав бумажной
                             массы вводят белые минеральные вещества: мел, тальк, каолин и др. Эта операция называется
                             наполнением.</p>
@@ -87,32 +97,41 @@
             <div class="products__container">
                 <div class="products__grid">
                     <div class="products-card">
+                        <img class="products-card__image" src="./assets/images/packege.png" alt="Picture of package">
                         <h3 class="products-card__title">Упаковка</h3>
                         <p class="products-card__undertext">Тираж: от 50 штук</p>
                         <p class="products-card__description">Сделано из крафт-бумаги или плотного картона. Упаковки
                             имеют различные формы и расцветки, изготовим форму под заказ.</p>
-                        <button class="products-card__button button--arrow">Подробнее</button>
+                        <button class="products-card__button">Подробнее</button>
+                        <img class="products-card__btnicon" src="./assets/icons/Arrow 1.png" alt="">
                     </div>
                     <div class="products-card">
+                        <img class="products-card__image" src="./assets/images/paperbag.png" alt="Picture of paper bag">
                         <h3 class="products-card__title">Пакеты</h3>
                         <p class="products-card__undertext">Тираж: от 200 штук</p>
                         <p class="products-card__description">С прямоугольным дном. От 10 см до 60 см по высоте.
                             Материалы: картон, крафт-бумага. Различные расцветки и дизайн.</p>
-                        <button class="products-card__button button--arrow">Подробнее</button>
+                        <button class="products-card__button">Подробнее</button>
+                        <img class="products-card__btnicon" src="./assets/icons/Arrow 1.png" alt="">
                     </div>
                     <div class="products-card">
+                        <img class="products-card__image" src="./assets/images/case.png" alt="Picture of cases">
                         <h3 class="products-card__title">Кейсы</h3>
                         <p class="products-card__undertext">Тираж: от 30 штук</p>
                         <p class="products-card__description">Подойдет для документов и других бумаг. Различные
                             расцветки, размеры и плотность. Материал: прессованная бумага.</p>
-                        <button class="products-card__button button--arrow">Подробнее</button>
+                        <button class="products-card__button">Подробнее</button>
+                        <img class="products-card__btnicon" src="./assets/icons/Arrow 1.png" alt="">
                     </div>
                     <div class="products-card">
+                        <img class="products-card__image" src="./assets/images/other.png"
+                            alt="Picture of other details">
                         <h3 class="products-card__title">Другие изделия</h3>
                         <p class="products-card__undertext">Тираж: от 100 штук</p>
                         <p class="products-card__description">Нестандартные упаковки, кейсы и другие изделия различных
                             размеров и конфигураций. Изготовим в кратчайшие сроки.</p>
-                        <button class="products-card__button button--arrow">Подробнее</button>
+                        <button class="products-card__button">Подробнее</button>
+                        <img class="products-card__btnicon" src="./assets/icons/Arrow 1.png" alt="">
                     </div>
                 </div>
             </div>
@@ -121,7 +140,7 @@
         <section class="companies">
             <div class="companies__container">
                 <a class="companies__logo" href="#">
-                    <img alt="Hahnemuhle" src="./assets/icons/hahnemuehle_logo.svg">
+                    <img class="companies__item" alt="Hahnemuhle" src="./assets/icons/hahnemuehle_logo.svg">
                 </a>
                 <a class="companies__logo" href="#">
                     <img alt="Canson" src="./assets/icons/canson_logo.png">
@@ -149,10 +168,10 @@
     </main>
 
     <footer class="footer">
-        <div class="footer__container">
-            <div class="footer__dark">
+        <div class="footer__dark">
+            <div class="footer__container">
                 <a class="footer__logo" href="#">
-                    <img alt="Simple company logo" src="./assets/icons/logo.svg">
+                    <img alt="Simple company logo" src="./assets/icons/logo_light.svg">
                 </a>
                 <div class="footer__socials">
                     <a class="footer__social" href="#">
@@ -169,9 +188,9 @@
                     </a>
                 </div>
             </div>
-            <div class="footer__light">
-                <p class="footer__copyright">Simple &copy; 2021</p>
-            </div>
+        </div>
+        <div class="footer__light">
+            <p class="footer__copyright">Simple &reg; 2021</p>
         </div>
     </footer>
 </body>
